@@ -5714,7 +5714,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2803395"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 204.47 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B103KB8NNNC"
 			(at 204.47 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5881,8 +5892,19 @@
 				)
 			)
 		)
-		(property "MPN" "C844759"
-			(at 106.68 43.815 0)
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 106.68 43.815 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603ZT0R00"
+			(at 106.68 43.815 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6038,17 +6060,6 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 222.885 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "C844759"
 			(at 222.885 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -6218,7 +6229,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844759"
+		(property "Manufacturer_Name" "Vishay Dale"
+			(at 125.73 33.655 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CRCW0603120KFKEA"
 			(at 125.73 33.655 0)
 			(hide yes)
 			(show_name no)
@@ -6310,7 +6332,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2803395"
+		(property "Manufacturer_Name" "Murata Electronics"
+			(at 133.985 33.655 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GRM32ER71E226KE15L"
 			(at 133.985 33.655 0)
 			(hide yes)
 			(show_name no)
@@ -6403,7 +6436,18 @@
 				)
 			)
 		)
-		(property "MPN" "C386084"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 39.37 33.655 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A106KAYNNNE"
 			(at 39.37 33.655 0)
 			(hide yes)
 			(show_name no)
@@ -6732,7 +6776,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844915"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 164.465 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603ZT0R00"
 			(at 164.465 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -6825,7 +6880,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844759"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 125.73 43.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT15K0"
 			(at 125.73 43.815 0)
 			(hide yes)
 			(show_name no)
@@ -7071,7 +7137,18 @@
 				)
 			)
 		)
-		(property "MPN" "C3877267"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 57.15 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B332KB8NNNC"
 			(at 57.15 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -7164,7 +7241,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844759"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 118.11 33.655 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 118.11 33.655 0)
 			(hide yes)
 			(show_name no)
@@ -7410,6 +7498,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 222.885 43.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS7A5201QRGRRQ1"
+			(at 222.885 43.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "14"
 			(uuid "61666e33-deb5-4952-a14f-5f50b7270b8b")
 		)
@@ -7627,7 +7737,18 @@
 				)
 			)
 		)
-		(property "MPN" "C386084"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 48.26 33.655 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A106KAYNNNE"
 			(at 48.26 33.655 0)
 			(hide yes)
 			(show_name no)
@@ -7952,17 +8073,26 @@
 				)
 			)
 		)
-		(property "MPN" "C844931"
-			(at 201.295 79.375 0)
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 221.615 99.695 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
-				(justify left bottom)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT4K70"
+			(at 221.615 99.695 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8044,7 +8174,18 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "Manufacturer_Name" "eByte"
+			(at 83.185 149.225 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "E22P-433M30S"
 			(at 83.185 149.225 0)
 			(hide yes)
 			(show_name no)
@@ -8197,17 +8338,6 @@
 				)
 			)
 		)
-		(property "MPN" "C844915"
-			(at 177.165 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "57a1d329-28fc-4c76-b894-92021fd7fa07")
 		)
@@ -8289,7 +8419,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 146.685 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 146.685 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -9076,17 +9217,6 @@
 				)
 			)
 		)
-		(property "MPN" "C844915"
-			(at 164.465 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "5f438cdc-7d18-4e4e-9991-523de8d52547")
 		)
@@ -9246,7 +9376,18 @@
 				)
 			)
 		)
-		(property "MPN" "C386084"
+		(property "Manufacturer_Name" "Taiyo Yuden"
+			(at 116.205 177.165 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "EMK325ABJ107MM"
 			(at 116.205 177.165 0)
 			(hide yes)
 			(show_name no)
@@ -9338,7 +9479,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2803395"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 254.635 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B103KB8NNNC"
 			(at 254.635 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9921,7 +10073,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2803395"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 195.58 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A106KAYNNNE"
 			(at 195.58 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -10014,7 +10177,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844759"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 247.015 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT12K1"
 			(at 247.015 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -10261,7 +10435,18 @@
 				)
 			)
 		)
-		(property "MPN" "C840621"
+		(property "Manufacturer_Name" "Vishay Dale"
+			(at 59.69 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "WSL1206R0100FEA18"
 			(at 59.69 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10613,7 +10798,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2214844"
+		(property "Manufacturer_Name" "Taiyo Yuden"
+			(at 106.68 177.165 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "EMK325ABJ107MM"
 			(at 106.68 177.165 0)
 			(hide yes)
 			(show_name no)
@@ -10705,7 +10901,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2803395"
+		(property "Manufacturer_Name" "Murata Electronics"
+			(at 142.875 33.655 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GRM32ER71E226KE15L"
 			(at 142.875 33.655 0)
 			(hide yes)
 			(show_name no)
@@ -10830,7 +11037,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED_G_0603_LTST-C190GKT"
+		(property "Value" "LTST-C190GKT"
 			(at 229.235 85.725 0)
 			(hide yes)
 			(show_name no)
@@ -10876,19 +11083,6 @@
 				)
 			)
 		)
-		(property "MPN" "C2909774"
-			(at 236.855 85.725 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Color" "Green"
 			(at 223.647 109.855 90)
 			(show_name no)
@@ -10898,6 +11092,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Manufacturer_Name" "Lite-On Inc."
+			(at 221.615 108.585 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "LTST-C190GKT"
+			(at 221.615 108.585 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -10982,7 +11198,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844759"
+		(property "Manufacturer_Name" "KOA Speer Electronics, Inc."
+			(at 247.015 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RN73R1JTTD2231B25"
 			(at 247.015 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -11151,7 +11378,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844759"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 66.04 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT11K0"
 			(at 66.04 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11243,17 +11481,6 @@
 				)
 			)
 		)
-		(property "MPN" "C237792"
-			(at 156.21 97.155 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "0546c76b-4eca-434e-bb03-a10d0d7d6b05")
 		)
@@ -11335,7 +11562,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 169.545 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 169.545 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -11426,7 +11664,18 @@
 				)
 			)
 		)
-		(property "MPN" "C88374"
+		(property "Manufacturer_Name" "Würth Elektronik"
+			(at 97.155 188.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "60612202111308"
 			(at 97.155 188.595 0)
 			(hide yes)
 			(show_name no)
@@ -11595,7 +11844,18 @@
 				)
 			)
 		)
-		(property "MPN" "C237792"
+		(property "Manufacturer_Name" "YAGEO"
+			(at 31.75 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
 			(at 31.75 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -11919,6 +12179,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 83.185 38.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS62902QRYTRQ1"
+			(at 83.185 38.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6c692db7-66ea-460c-8760-52a923733304")
 		)
@@ -12175,7 +12457,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2803395"
+		(property "Manufacturer_Name" "Murata Electronics"
+			(at 262.255 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GRM32ER71E226KE15L"
 			(at 262.255 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -12267,7 +12560,18 @@
 				)
 			)
 		)
-		(property "MPN" "C237792"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 164.465 97.155 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603ZT0R00"
 			(at 164.465 97.155 0)
 			(hide yes)
 			(show_name no)
@@ -12823,6 +13127,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 82.55 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "INA226AQDGSRQ1"
+			(at 82.55 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c1ab078a-4693-4973-93a1-8d31e8e9334d")
 		)
@@ -12928,7 +13254,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "YAGEO"
+			(at 54.61 177.165 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
 			(at 54.61 177.165 0)
 			(hide yes)
 			(show_name no)
@@ -13174,7 +13511,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2803395"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 108.585 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 108.585 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -13267,7 +13615,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "YAGEO"
+			(at 59.055 177.165 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
 			(at 59.055 177.165 0)
 			(hide yes)
 			(show_name no)
@@ -13514,7 +13873,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844915"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 177.165 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603ZT0R00"
 			(at 177.165 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -13681,7 +14051,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "Manufacturer_Name" "Coilcraft"
 			(at 106.68 28.575 90)
 			(hide yes)
 			(show_name no)
@@ -13692,8 +14062,9 @@
 				)
 			)
 		)
-		(property "Field6" "XGL4020-222ME"
-			(at 106.68 26.543 90)
+		(property "Manufacturer_Part_Number" " XGL4020-222MEC "
+			(at 106.68 28.575 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

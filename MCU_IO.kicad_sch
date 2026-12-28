@@ -8704,7 +8704,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 45.085 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 45.085 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8796,7 +8807,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 197.485 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 197.485 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8888,7 +8910,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 89.535 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 89.535 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -8980,7 +9013,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 36.195 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 36.195 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9149,7 +9193,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 274.32 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 274.32 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9241,7 +9296,18 @@
 				)
 			)
 		)
-		(property "MPN" "C231329"
+		(property "Manufacturer_Name" "WEC"
+			(at 223.52 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "PTS647SM38SMTR2LFS"
 			(at 223.52 55.88 90)
 			(hide yes)
 			(show_name no)
@@ -9333,7 +9399,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 18.415 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 18.415 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -9415,6 +9492,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 195.58 146.685 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 195.58 146.685 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS3435AFACADDFRQ1"
 			(at 195.58 146.685 0)
 			(hide yes)
 			(show_name no)
@@ -9679,7 +9778,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 36.195 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 36.195 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -9848,7 +9958,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2214844"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 227.965 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10A105KB8NNNC"
 			(at 227.965 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9941,7 +10062,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 238.76 144.145 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 238.76 144.145 0)
 			(hide yes)
 			(show_name no)
@@ -10035,7 +10167,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2590"
+		(property "Manufacturer_Name" "Infineon Technologies"
+			(at 196.215 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "IRLML2803TRPBF"
 			(at 196.215 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -10282,17 +10425,6 @@
 				)
 			)
 		)
-		(property "DNI" "DNI"
-			(at 196.215 80.645 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "19a3c94b-358d-4345-8e6c-41ea60e0ffa8")
 		)
@@ -10372,7 +10504,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844545"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 42.545 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT27R0"
 			(at 42.545 175.26 90)
 			(hide yes)
 			(show_name no)
@@ -10928,7 +11071,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 62.865 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 62.865 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -11018,7 +11172,18 @@
 				)
 			)
 		)
-		(property "MPN" "C346205"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 24.765 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10C150JB8NNNC"
 			(at 24.765 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -11185,7 +11350,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 220.98 144.145 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603ZT0R00"
 			(at 220.98 144.145 90)
 			(hide yes)
 			(show_name no)
@@ -11277,7 +11453,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 71.755 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 71.755 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -11370,7 +11557,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 223.52 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 223.52 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -11539,7 +11737,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 227.965 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 227.965 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11629,7 +11838,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844545"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 42.545 170.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT27R0"
 			(at 42.545 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -11719,7 +11939,18 @@
 				)
 			)
 		)
-		(property "MPN" "C42415655"
+		(property "Manufacturer_Name" "Raspberry Pi"
+			(at 78.105 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SC1510-A4"
 			(at 78.105 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -12051,7 +12282,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2890040"
+		(property "Manufacturer_Name" "SparkFun Electronics"
+			(at 116.205 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "16347"
 			(at 116.205 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -12149,7 +12391,18 @@
 				)
 			)
 		)
-		(property "MPN" "C3029194"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 45.085 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RNCP0603FTD10R0"
 			(at 45.085 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -12319,18 +12572,18 @@
 				)
 			)
 		)
-		(property "Part" "12MHz"
-			(at 33.02 124.46 90)
+		(property "Manufacturer_Name" "Abracon LLC"
+			(at 36.195 123.19 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "MPN" "C20625731"
+		(property "Manufacturer_Part_Number" "ABM8-272-T3"
 			(at 36.195 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -12428,7 +12681,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 45.085 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 45.085 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -12510,17 +12774,6 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 256.54 151.765 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "C3029194"
 			(at 256.54 151.765 0)
 			(hide yes)
 			(show_name no)
@@ -12766,7 +13019,18 @@
 				)
 			)
 		)
-		(property "MPN" "C386084"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 18.415 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A475KBQNNNE"
 			(at 18.415 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -12858,7 +13122,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 27.305 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 27.305 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -12950,7 +13225,18 @@
 				)
 			)
 		)
-		(property "MPN" "C3029194"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 256.54 141.605 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603ZT0R00"
 			(at 256.54 141.605 0)
 			(hide yes)
 			(show_name no)
@@ -13054,6 +13340,28 @@
 			)
 		)
 		(property "FeRAM (Alt)" "CY15B108QN-40SXI"
+			(at 250.19 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Winbond Electronics"
+			(at 250.19 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "W25Q32JVSNIQ"
 			(at 250.19 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13552,7 +13860,18 @@
 				)
 			)
 		)
-		(property "MPN" "C16193991"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 45.085 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10A225KA8NNNC"
 			(at 45.085 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13642,7 +13961,18 @@
 				)
 			)
 		)
-		(property "MPN" "C346205"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 24.765 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10C150JB8NNNC"
 			(at 24.765 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -13809,7 +14139,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2484712"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 42.545 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RNCP0603FTD1K00"
 			(at 42.545 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -13901,7 +14242,18 @@
 				)
 			)
 		)
-		(property "MPN" "C231329"
+		(property "Manufacturer_Name" "WEC"
+			(at 219.075 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "PTS647SM38SMTR2LFS"
 			(at 219.075 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -14071,7 +14423,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 80.645 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 80.645 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -14161,7 +14524,7 @@
 				)
 			)
 		)
-		(property "MPN" "C42411119"
+		(property "Manufacturer_Name" "Abracon LLC"
 			(at 41.275 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -14172,8 +14535,9 @@
 				)
 			)
 		)
-		(property "Field6" "3.3uH"
-			(at 41.275 98.425 90)
+		(property "Manufacturer_Part_Number" "AOTA-B201610S3R3-101-T"
+			(at 41.275 96.52 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14261,7 +14625,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844757"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 36.195 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RNCP0603FTD200R"
 			(at 36.195 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -14507,7 +14882,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 53.975 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 53.975 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -14597,7 +14983,18 @@
 				)
 			)
 		)
-		(property "MPN" "C3861036"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 36.195 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A475KBQNNNE"
 			(at 36.195 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -14680,6 +15077,28 @@
 		)
 		(property "Description" "64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)"
 			(at 173.355 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "AP Memory "
+			(at 173.355 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "APS6404L-3SQRx-SN"
+			(at 173.355 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14787,7 +15206,18 @@
 				)
 			)
 		)
-		(property "MPN" "C3861036"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 36.195 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A475KBQNNNE"
 			(at 36.195 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -14956,7 +15386,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 104.775 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 104.775 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -15125,7 +15566,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 27.305 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 27.305 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -15524,7 +15976,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 233.045 149.225 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 233.045 149.225 90)
 			(hide yes)
 			(show_name no)
@@ -15617,8 +16080,19 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
-			(at 169.545 149.225 0)
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 169.545 149.225 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B103KB8NNNC"
+			(at 169.545 149.225 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15709,7 +16183,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2484712"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 223.52 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RNCP0603FTD1K00"
 			(at 223.52 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -15802,8 +16287,19 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
-			(at 169.545 144.145 0)
+		(property "Manufacturer_Name" "KEMET"
+			(at 169.545 144.145 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "C1210C104J5GACAUTO"
+			(at 169.545 144.145 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15972,7 +16468,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 146.685 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 146.685 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -16218,7 +16725,18 @@
 				)
 			)
 		)
-		(property "MPN" "C237792"
+		(property "Manufacturer_Name" "YAGEO"
+			(at 196.215 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
 			(at 196.215 106.68 0)
 			(hide yes)
 			(show_name no)

@@ -680,7 +680,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844931"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 113.03 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT4K70"
 			(at 113.03 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -782,17 +793,6 @@
 				)
 			)
 		)
-		(property "DNI" "DNI"
-			(at 173.99 109.22 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "9968c90c-ff52-4ac0-9e8a-dd0188c5307f")
 		)
@@ -841,7 +841,7 @@
 				)
 			)
 		)
-		(property "Value" "MMBT2907"
+		(property "Value" "MMBT2907ALT1G"
 			(at 120.65 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -887,8 +887,8 @@
 				)
 			)
 		)
-		(property "MPN" "C5354954"
-			(at 120.65 97.79 0)
+		(property "Manufacturer_Name" "onsemi"
+			(at 120.65 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -898,19 +898,8 @@
 				)
 			)
 		)
-		(property "Sim.Device" "PNP"
-			(at 120.65 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 120.65 97.79 0)
+		(property "Manufacturer_Part_Number" "MMBT2907ALT1G"
+			(at 120.65 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1014,7 +1003,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2484712"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 173.99 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RNCP0603FTD1K00"
 			(at 173.99 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -1116,7 +1116,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2484712"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 173.99 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RNCP0603FTD1K00"
 			(at 173.99 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -1218,7 +1229,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844915"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 110.49 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603ZT0R00"
 			(at 110.49 100.33 90)
 			(hide yes)
 			(show_name no)

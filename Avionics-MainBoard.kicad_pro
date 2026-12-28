@@ -179,6 +179,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -190,6 +191,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -201,6 +203,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -491,6 +494,7 @@
       "pin_to_pin": "ignore",
       "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -538,8 +542,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -562,7 +566,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "",
+    "bom_export_filename": "bom/Avionics-MainBoard.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -593,10 +597,10 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "Footprint",
           "name": "Footprint",
           "show": true
@@ -621,68 +625,44 @@
         },
         {
           "group_by": false,
-          "label": "Arrow Part Number",
-          "name": "Arrow Part Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Arrow Price/Stock",
-          "name": "Arrow Price/Stock",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "DNI",
-          "name": "DNI",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Flight",
           "name": "Flight",
           "show": false
         },
         {
           "group_by": false,
-          "label": "Height",
-          "name": "Height",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Manufacturer_Name",
           "name": "Manufacturer_Name",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Manufacturer_Part_Number",
           "name": "Manufacturer_Part_Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser Part Number",
-          "name": "Mouser Part Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Mouser Price/Stock",
-          "name": "Mouser Price/Stock",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Proto",
-          "name": "Proto",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Description",
           "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "FeRAM (Alt)",
+          "name": "FeRAM (Alt)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Color",
+          "name": "Color",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MRAM (Alt)",
+          "name": "MRAM (Alt)",
           "show": false
         }
       ],
@@ -750,7 +730,7 @@
         "uuid": "4c932743-8c6f-426e-9c1f-5a3f2b32c70d"
       }
     ],
-    "used_designators": "TP1-8,#FLG1-13,R13-16,R20-29,R32-40,R42,R44-45,R52-54,R78-89,R95,R117,R136-149,R153-191,H5-6,BT2,JP1,U4-11,U13,U18-24,C24-25,C31-39,C42-52,C56-58,C61-62,C69,C75-80,C83-96,#PWR10-11,#PWR14,#PWR20-22,#PWR24-32,#PWR34,#PWR41,#PWR43-44,#PWR62,#PWR64-72,#PWR74-79,#PWR92,#PWR96-97,#PWR99-103,#PWR105-107,#PWR109-114,#PWR116-130,#PWR132-145,#PWR149-150,#PWR153-158,#PWR160,#PWR162-165,#PWR167-169,#PWR172-173,#PWR175-176,#PWR179-180,#PWR184,#PWR186,#PWR190-191,#PWR193,#PWR195,#PWR198-205,#PWR207-224,#PWR226,#PWR228-231,#PWR233-234,#PWR236-239,#PWR248-266,#PWR313-314,D2-6,D13-16,D19,D21,Q2-3,Q23-33,#SUPPLY9-10,#SUPPLY13-14,#SUPPLY16,#SUPPLY20-26,L2-4,J14-15,J20-28",
+    "used_designators": "#FLG1-13,#PWR10-11,#PWR14,#PWR20-22,#PWR24-32,#PWR34,#PWR41,#PWR43-44,#PWR62,#PWR64-72,#PWR74-79,#PWR92,#PWR96-97,#PWR99-103,#PWR105-107,#PWR109-114,#PWR116-130,#PWR132-145,#PWR149-150,#PWR153-158,#PWR160,#PWR162-165,#PWR167-169,#PWR172-173,#PWR175-176,#PWR179-180,#PWR184,#PWR186,#PWR190-191,#PWR193,#PWR195,#PWR198-205,#PWR207-224,#PWR226,#PWR228-231,#PWR233-234,#PWR236-239,#PWR248-266,#PWR313-314,#SUPPLY9-10,#SUPPLY13-14,#SUPPLY16,#SUPPLY20-26,BT2,C24-25,C31-39,C42-52,C56-58,C61-62,C69,C75-80,C83-96,D2-6,D13-16,D19,D21,H5-6,J14-15,J20-28,JP1,L2-4,Q2-3,Q23-33,R13-16,R20-29,R32-40,R42,R44-45,R52-54,R78-89,R95,R117,R136-149,R153-191,TP1-8,U4-11,U13,U18-24",
     "variants": []
   },
   "sheets": [

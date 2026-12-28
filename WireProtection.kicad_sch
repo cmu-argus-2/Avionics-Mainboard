@@ -1625,8 +1625,8 @@
 				)
 			)
 		)
-		(property "MPN" "C3280240"
-			(at 165.1 132.08 0)
+		(property "Manufacturer_Name" "Nexperia USA Inc."
+			(at 151.13 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1634,7 +1634,17 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "NX3008NBKS,115"
+			(at 151.13 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -1768,7 +1778,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "ON Semiconductor"
+		(property "Manufacturer_Name" "onsemi"
 			(at 151.13 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1779,19 +1789,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MBT2222ADW1T1G"
+		(property "Manufacturer_Part_Number" "MBT2222ADW1T1"
 			(at 148.59 84.709 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Proto" "MBT2222ADW1T1G"
-			(at 151.13 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1922,7 +1921,18 @@
 				)
 			)
 		)
-		(property "MPN" "C161232"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 157.48 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B103KB8NNNC"
 			(at 157.48 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2042,7 +2052,18 @@
 				)
 			)
 		)
-		(property "MPN" "C237792"
+		(property "Manufacturer_Name" "YAGEO"
+			(at 140.97 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
 			(at 140.97 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2151,17 +2172,6 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 144.78 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DNI" "DNI"
-			(at 144.78 135.382 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2280,7 +2290,18 @@
 				)
 			)
 		)
-		(property "MPN" "C118142"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 157.48 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT200K"
 			(at 157.48 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2398,7 +2419,18 @@
 				)
 			)
 		)
-		(property "MPN" "C844802"
+		(property "Manufacturer_Name" "Vishay Dale"
+			(at 139.7 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CRCW0603680RFKEA"
 			(at 139.7 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -2633,7 +2665,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "ON Semiconductor"
+		(property "Manufacturer_Name" "onsemi"
 			(at 151.13 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2644,19 +2676,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MBT2222ADW1T1G"
+		(property "Manufacturer_Part_Number" "MBT2222ADW1T1"
 			(at 153.67 101.2444 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Proto" "MBT2222ADW1T1G"
-			(at 151.13 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2787,7 +2808,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 151.13 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 151.13 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -2908,8 +2940,8 @@
 				)
 			)
 		)
-		(property "MPN" "C3280240"
-			(at 149.86 127 0)
+		(property "Manufacturer_Name" "Nexperia USA Inc."
+			(at 135.89 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2917,7 +2949,17 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Manufacturer_Part_Number" "NX3008NBKS,115"
+			(at 135.89 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3041,7 +3083,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 157.48 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 157.48 74.93 0)
 			(hide yes)
 			(show_name no)

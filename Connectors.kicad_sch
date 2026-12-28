@@ -5876,6 +5876,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "Samtec Inc."
+			(at 104.775 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "QSH-030-01-L-D-A"
+			(at 104.775 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "19"
 			(uuid "810e44cf-be88-4eb8-bbd0-76a8fdc355b9")
 		)
@@ -7047,6 +7069,28 @@
 			)
 		)
 		(property "Description" "Generic shielded connector, double row, 02x30, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 186.055 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Samtec Inc."
+			(at 186.055 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "QTH-030-01-L-D-A"
 			(at 186.055 94.615 0)
 			(hide yes)
 			(show_name no)

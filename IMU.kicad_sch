@@ -4249,6 +4249,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "YAGEO"
+			(at 55.245 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
+			(at 55.245 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "96a5a4fe-9c5d-4fae-81a5-960ac8757899")
 		)
@@ -4330,6 +4352,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 41.91 45.085 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603ZT0R00"
+			(at 41.91 45.085 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "53edd920-029b-4e74-8e4b-6b995b342c57")
 		)
@@ -4367,7 +4411,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED_G_0603_LTST-C190GKT"
+		(property "Value" "LTST-C190GKT"
 			(at 101.6 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4413,19 +4457,6 @@
 				)
 			)
 		)
-		(property "MPN" "C2909774"
-			(at 109.22 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Color" "Green"
 			(at 96.012 148.59 90)
 			(show_name no)
@@ -4435,6 +4466,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Manufacturer_Name" "Lite-On Inc."
+			(at 93.98 147.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "LTST-C190GKT"
+			(at 93.98 147.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -4509,6 +4562,28 @@
 		)
 		(property "Description" "iNEMO inertial module with embedded Machine Learning Core: always-on 3D accelerometer and 3D gyroscope with digital output for industrial applications, LGA-14"
 			(at 154.94 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "STMicroelectronics"
+			(at 153.67 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ASM330LHHG1TR"
+			(at 153.67 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4792,7 +4867,18 @@
 				)
 			)
 		)
-		(property "MPN" "C237112"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 81.915 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 81.915 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4885,7 +4971,18 @@
 				)
 			)
 		)
-		(property "MPN" "C237112"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 93.98 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT2K70"
 			(at 93.98 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -4977,7 +5074,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 85.09 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A106KAYNNNE"
 			(at 85.09 59.055 0)
 			(hide yes)
 			(show_name no)
@@ -5146,7 +5254,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 169.545 57.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A106KAYNNNE"
 			(at 169.545 57.785 0)
 			(hide yes)
 			(show_name no)
@@ -5319,6 +5438,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "YAGEO"
+			(at 54.61 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
+			(at 54.61 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d62e15cd-afaf-4ddd-95f2-76efeabdc9e2")
 		)
@@ -5478,7 +5619,18 @@
 				)
 			)
 		)
-		(property "MPN" "C237112"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 81.28 53.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 81.28 53.975 0)
 			(hide yes)
 			(show_name no)
@@ -5570,7 +5722,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 184.785 139.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 184.785 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -5847,7 +6010,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 42.545 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A106KAYNNNE"
 			(at 42.545 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6017,8 +6191,19 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
-			(at 121.285 153.67 90)
+		(property "Manufacturer_Name" "YAGEO"
+			(at 121.285 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
+			(at 121.285 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6098,6 +6283,28 @@
 		)
 		(property "Description" ""
 			(at 153.67 75.565 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Memsic Inc."
+			(at 153.67 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MMC5983MA"
+			(at 153.67 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6385,7 +6592,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 41.91 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A106KAYNNNE"
 			(at 41.91 59.055 0)
 			(hide yes)
 			(show_name no)
@@ -6477,7 +6695,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 178.435 57.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10A105KB8NNNC"
 			(at 178.435 57.785 0)
 			(hide yes)
 			(show_name no)
@@ -6557,6 +6786,28 @@
 			)
 		)
 		(property "Description" "1V to 5.5V, 2A, 80mΩ Ultra-Low Leakage Load Switch, SOT23-6"
+			(at 68.58 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 68.58 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS22917DBVR"
 			(at 68.58 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -6660,7 +6911,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 175.26 139.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 175.26 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -6830,8 +7092,19 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
-			(at 129.54 129.54 90)
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 129.54 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
+			(at 129.54 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6912,6 +7185,28 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 42.545 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 42.545 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603ZT0R00"
 			(at 42.545 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -7004,8 +7299,19 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
-			(at 127.635 44.45 90)
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 127.635 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
+			(at 127.635 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7174,8 +7480,19 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
-			(at 129.54 153.67 90)
+		(property "Manufacturer_Name" "YAGEO"
+			(at 129.54 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
+			(at 129.54 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7344,7 +7661,18 @@
 				)
 			)
 		)
-		(property "MPN" "C237112"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 93.98 55.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT2K70"
 			(at 93.98 55.245 0)
 			(hide yes)
 			(show_name no)
@@ -7518,8 +7846,19 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
-			(at 127.635 63.5 90)
+		(property "Manufacturer_Name" "YAGEO"
+			(at 127.635 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
+			(at 127.635 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7918,7 +8257,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 85.725 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A106KAYNNNE"
 			(at 85.725 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8043,7 +8393,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED_G_0603_LTST-C190GKT"
+		(property "Value" "LTST-C190GKT"
 			(at 101.6 38.735 0)
 			(hide yes)
 			(show_name no)
@@ -8089,19 +8439,6 @@
 				)
 			)
 		)
-		(property "MPN" "C2909774"
-			(at 109.22 38.735 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Color" "Green"
 			(at 96.012 62.865 90)
 			(show_name no)
@@ -8111,6 +8448,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Manufacturer_Name" "Lite-On Inc."
+			(at 93.98 61.595 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "LTST-C190GKT"
+			(at 93.98 61.595 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8259,6 +8618,28 @@
 			)
 		)
 		(property "Description" "1V to 5.5V, 2A, 80mΩ Ultra-Low Leakage Load Switch, SOT23-6"
+			(at 67.945 53.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 67.945 53.975 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS22917DBVR"
 			(at 67.945 53.975 0)
 			(hide yes)
 			(show_name no)

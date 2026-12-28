@@ -12,7 +12,7 @@
 		(comment 1 "N. Khera")
 	)
 	(lib_symbols
-		(symbol "Argus-IC:TPS22992"
+		(symbol "Argus-IC:TPS22997RYZR"
 			(pin_names
 				(offset 1.016)
 			)
@@ -32,19 +32,19 @@
 					(justify left)
 				)
 			)
-			(property "Value" "TPS22992"
-				(at 1.905 -16.51 0)
+			(property "Value" "TPS22997RYZR"
+				(at 11.43 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
 			)
-			(property "Footprint" ""
-				(at 22.86 -17.78 0)
+			(property "Footprint" "Argus-IC:TI_WQFN-HR-10_1.5x2mm_P0.5mm_RYZ0010A"
+				(at 0 -19.685 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -55,8 +55,8 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" ""
-				(at 0 0 0)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22997.pdf"
+				(at 0 -20.955 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -77,7 +77,7 @@
 					)
 				)
 			)
-			(symbol "TPS22992_0_0"
+			(symbol "TPS22997RYZR_0_0"
 				(rectangle
 					(start -11.43 15.24)
 					(end 11.43 -15.24)
@@ -90,7 +90,7 @@
 					)
 				)
 			)
-			(symbol "TPS22992_1_0"
+			(symbol "TPS22997RYZR_1_0"
 				(pin input line
 					(at -15.24 0 0)
 					(length 3.81)
@@ -127,6 +127,25 @@
 						)
 					)
 				)
+				(pin power_in line
+					(at -15.24 10.16 0)
+					(length 3.81)
+					(hide yes)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin input line
 					(at 15.24 0 180)
 					(length 3.81)
@@ -137,7 +156,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -155,7 +174,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -173,7 +192,7 @@
 							)
 						)
 					)
-					(number "5"
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -191,7 +210,26 @@
 							)
 						)
 					)
-					(number "6"
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 10.16 180)
+					(length 3.81)
+					(hide yes)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -209,7 +247,7 @@
 							)
 						)
 					)
-					(number "7"
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -227,7 +265,7 @@
 							)
 						)
 					)
-					(number "8"
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2615,6 +2653,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 65.405 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603ZT0R00"
+			(at 65.405 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3dce540d-09aa-42e4-bd3c-ab70f83d2bbc")
 		)
@@ -2687,6 +2747,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 165.1 88.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Murata Electronics"
+			(at 165.1 88.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GRM32ER71E226KE15L"
 			(at 165.1 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -2965,7 +3047,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED_G_0603_LTST-C190GKT"
+		(property "Value" "LTST-C190GKT"
 			(at 134.62 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3011,19 +3093,6 @@
 				)
 			)
 		)
-		(property "MPN" "C2909774"
-			(at 142.24 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Color" "Green"
 			(at 129.032 90.17 90)
 			(show_name no)
@@ -3033,6 +3102,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Manufacturer_Name" "Lite-On Inc."
+			(at 127 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "LTST-C190GKT"
+			(at 127 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3115,7 +3206,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 182.88 75.565 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT10K0"
 			(at 182.88 75.565 90)
 			(hide yes)
 			(show_name no)
@@ -3439,7 +3541,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 56.515 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21A106KAYNNNE"
 			(at 56.515 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3532,7 +3645,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 173.99 88.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC"
 			(at 173.99 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -3701,6 +3825,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 56.515 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603ZT0R00"
+			(at 56.515 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a64a859c-0e65-4921-a146-2d4cefd08dc6")
 		)
@@ -3857,7 +4003,18 @@
 				)
 			)
 		)
-		(property "MPN" "C585350"
+		(property "Manufacturer_Name" "Molex"
+			(at 213.36 88.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "104031-0811"
 			(at 213.36 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -4054,8 +4211,19 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
-			(at 71.755 103.505 90)
+		(property "Manufacturer_Name" "YAGEO"
+			(at 71.755 103.505 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
+			(at 71.755 103.505 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4147,6 +4315,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Name" "Murata Electronics"
+			(at 156.21 88.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "GRM32ER71E226KE15L"
+			(at 156.21 88.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7741ec66-4026-4046-8c80-97b216d16db4")
 		)
@@ -4163,7 +4353,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Argus-IC:TPS22992")
+		(lib_id "Argus-IC:TPS22997RYZR")
 		(at 92.075 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -4183,7 +4373,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS22992"
+		(property "Value" "TPS22997RYZR"
 			(at 92.075 71.755 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4193,8 +4383,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Argus-IC:TPS22992"
-			(at 114.935 106.68 0)
+		(property "Footprint" "Argus-IC:TI_WQFN-HR-10_1.5x2mm_P0.5mm_RYZ0010A"
+			(at 92.075 108.585 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4205,8 +4395,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
-			(at 92.075 88.9 0)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22997.pdf"
+			(at 92.075 109.855 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4217,6 +4407,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 92.075 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 92.075 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS22997RYZR"
 			(at 92.075 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4250,6 +4462,12 @@
 		)
 		(pin "4"
 			(uuid "a75978df-68ef-4b39-ad42-3e2fa1c63afb")
+		)
+		(pin "9"
+			(uuid "e5b80242-4783-4cd1-977a-f39bd96b1fdf")
+		)
+		(pin "10"
+			(uuid "3213f2a9-52c0-49eb-991d-732064d7322b")
 		)
 		(instances
 			(project "Avionics-MainBoard"
@@ -4327,7 +4545,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 65.405 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10A105KB8NNNC"
 			(at 65.405 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4524,7 +4753,18 @@
 				)
 			)
 		)
-		(property "MPN" "C307348"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+			(at 112.395 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL10B102KB8NNNC"
 			(at 112.395 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4694,7 +4934,18 @@
 				)
 			)
 		)
-		(property "MPN" "C237112"
+		(property "Manufacturer_Name" "Stackpole Electronics Inc"
+			(at 127 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RMCF0603FT2K70"
 			(at 127 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4785,17 +5036,6 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
-			(at 92.075 64.135 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "4231e67a-7e44-4f9b-b3a0-161336725c95")
 		)
@@ -4877,8 +5117,19 @@
 				)
 			)
 		)
-		(property "MPN" "C2479067"
-			(at 118.11 82.55 90)
+		(property "Manufacturer_Name" "YAGEO"
+			(at 118.11 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
+			(at 118.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
